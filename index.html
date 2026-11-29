@@ -7,7 +7,7 @@
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Every Starfield game setting and INI setting with its built-in default value, searchable.">
 <style>
-/* House style (SiteStyle kit, 2026-11-29): theme, 240px menu, panels, What's new, footer, phone layout. */
+/* House style (2026-11-29): theme, 240px menu, panels, What's new, footer, phone layout. */
 :root {
   --bg: #f5f6f8; --surface: #ffffff; --panel2: #edf0f5; --fg: #1b2130; --muted: #5b6476; --line: #dce0e8; --accent: #2f56c9;
   --accent-soft: #e6ebfb; --mark: #fff1a8; --warn: #8a5a00; --warn-soft: #fff4d6; --ok: #1f7a4d; --ok-soft: #e3f4ea;
@@ -156,7 +156,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </head>
 <body>
 <div class="layout">
-<nav class="toc" aria-label="Sections" data-spy="a.sec" data-spy-line="120"><ul>
+<nav class="toc" aria-label="Sections" data-spy="a.sec" data-spy-line="240"><ul>
   <li><a class="sec" href="#top">Top</a></li>
   <li class="gap"><a class="sec edge" style="--h: 25" href="#news">What's new</a></li>
   <li><a class="sec edge" style="--h: 170" href="#kinds">Kinds, tips and fossils</a></li>
@@ -171,7 +171,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">Starfield 1.16.244.0 &middot; 6,834 game settings &middot; 4,923 INI settings &middot; +3,781 Creation Kit only &middot; built 2026-11-29 16:46 UTC</p>
+  <p class="eyebrow">Starfield 1.16.244.0 &middot; 6,834 game settings &middot; 4,923 INI settings &middot; +3,781 Creation Kit only &middot; built 2026-11-29 17:03 UTC</p>
   <h1>Starfield Game Settings</h1>
   <p class="lede">This page lists every setting Starfield knows about, with its built-in default value: the game settings you change with <code>setgs</code>,
   the INI settings you change with <code>setini</code> or an INI file, and the extra ones only the Creation Kit uses.
@@ -475,9 +475,8 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 })();
 </script>
 <script>
-/* SiteStyle house kit: spy.js (2026-11-29)
-   Lights the menu link of the section in view. This is the Development Hub's script (StarfieldEssentialsHub\build.py,
-   SPY, hub 0e274e3, after five code-review rounds) made generic. Inline it in a <script> at the end of <body>;
+/* Menu highlight (2026-11-29)
+   Lights the menu link of the section in view. It is the same script on every Richard Presents page. Inline it in a <script> at the end of <body>;
    it has no dependencies and changes nothing but the links' "active" class and aria-current.
 
    Settings, as attributes on the menu element (all optional):
