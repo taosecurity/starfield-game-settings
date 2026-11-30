@@ -171,7 +171,7 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
 </ul></nav>
 <main>
 <header id="top">
-  <p class="eyebrow">Starfield 1.16.244.0 &middot; 6,834 game settings &middot; 4,923 INI settings &middot; +3,781 Creation Kit only &middot; built 2026-11-29 17:08 UTC</p>
+  <p class="eyebrow">Starfield 1.16.244.0 &middot; 6,834 game settings &middot; 4,923 INI settings &middot; +3,781 Creation Kit only &middot; built 2026-11-30 15:13 UTC</p>
   <h1>Starfield Game Settings</h1>
   <p class="lede">This page lists every setting Starfield knows about, with its built-in default value: the game settings you change with <code>setgs</code>,
   the INI settings you change with <code>setini</code> or an INI file, and the extra ones only the Creation Kit uses.
@@ -188,10 +188,15 @@ footer { font-size: 12px; color: var(--muted); text-align: center; border-top: 1
     <li><strong>2026-11-29.</strong> The page now has the same look as the other Richard Presents pages: the same menu, What's new panel, section panels and footer. The search bar now sits right after What's new, and the page no longer scrolls sideways on a phone.</li>
     <li><strong>2026-11-21.</strong> Seven more game settings are marked "changes default": small value changes in <code>Starfield.esm</code> were hidden before. The page also says that DLC changes to existing settings are not shown.</li>
     <li><strong>2026-11-20.</strong> The console section now says how to open the console, and the value-type list uses the spelling color.</li>
-    <li><strong>2026-11-19.</strong> The page now includes the 17 game settings that exist only in the DLC, for 6,834 settings in all.</li>
-    <li><strong>2026-11-19.</strong> Two extraction bugs were fixed, and the counts were checked against version 2.0.0 of the settings spreadsheet.</li>
-    <li><strong>2026-11-09.</strong> A Clear button next to the search box empties it in one click.</li>
   </ul>
+  <details class="news-older">
+    <summary style="cursor: pointer; color: var(--muted)">Earlier changes (3)</summary>
+    <ul>
+      <li><strong>2026-11-19.</strong> The page now includes the 17 game settings that exist only in the DLC, for 6,834 settings in all.</li>
+      <li><strong>2026-11-19.</strong> Two extraction bugs were fixed, and the counts were checked against version 2.0.0 of the settings spreadsheet.</li>
+      <li><strong>2026-11-09.</strong> A Clear button next to the search box empties it in one click.</li>
+    </ul>
+  </details>
 </section>
 <div class="bar" role="search">
   <span class="qwrap"><input type="search" id="q" placeholder="Search names, categories, values, FormIDs (press / to focus)" aria-label="Search settings" autocomplete="off"><button type="button" class="qclear" aria-label="Clear the search box" onclick="var q=document.getElementById('q');q.value='';q.dispatchEvent(new Event('input'));q.focus()">Clear</button></span>
