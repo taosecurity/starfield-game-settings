@@ -12,7 +12,11 @@ The data was read from Starfield game version 1.16.244.0.
 - `ini-settings.json` and `ini-settings.csv` hold every INI setting on the page (4,923 rows).
 - `creation-kit-settings.json` and `creation-kit-settings.csv` hold the settings only the Creation Kit has (3,781 rows).
 
-The JSON files are one object with the keys `game_version`, `generated` (the date the files were made), `source` (the page address), `fields` (a one-sentence description of every field) and `rows` (the list of records). The CSV files hold the same rows in UTF-8 with a header row. Where a field is a list, the CSV joins its values with a semicolon and a space (`; `).
+Each JSON file is one object with the keys `game_version`, `generated` (the date the files were made), `source` (the page address), `fields` (a one-sentence description of every field) and `rows` (the list of records). Each CSV file holds the same rows in UTF-8 with a header row.
+
+Yes-or-no fields appear as `true` or `false` in the JSON files and as the text `true` or `false` in the CSV files. A value that does not apply appears as an empty string (or an empty list) in the JSON files and as an empty cell in the CSV files.
+
+Some text cells start with a plus sign, a minus sign, an equals sign or an at sign. Spreadsheet programs may read such cells as formulas, so import the CSV files with every column set to text, or use the JSON files instead. The data itself is not altered.
 
 ## Every game setting on the page
 
@@ -62,8 +66,6 @@ Changes that a DLC plugin makes to a setting that already exists are not include
 
 The files hold only our own extraction. They do not include any data from other people's settings lists.
 
-In the CSV files an empty cell means that the value does not apply to that row.
-
 ## License
 
-These files are released under the MIT License, the same license as the rest of this repository (see the LICENSE file in the repository root).
+The data is released under the MIT License. The full text is in the LICENSE file at https://github.com/taosecurity/starfield-game-settings/blob/main/LICENSE.
