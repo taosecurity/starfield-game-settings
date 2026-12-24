@@ -9,6 +9,14 @@
   "spy.js": "assets/spy.4c040438c5.js"
  },
  "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'",
+ "facts": {
+  "counts": [
+   "6,834 game settings",
+   "4,923 INI settings",
+   "3,781 Creation Kit only settings"
+  ],
+  "game": "1.16.244"
+ },
  "files": [
   ".nojekyll",
   "assets/house.1b1444414a.css",
@@ -20,12 +28,12 @@
   "assets/spy.4c040438c5.js",
   "index.html"
  ],
- "fingerprint": "sha256:196314aad1154b3515ff6d1b10fa6d9ddc5e0f1bc1fa3bc4e47bcbdf2e8e935a",
+ "fingerprint": "sha256:ef6526b3520d715e29beac3eecee7c76bcfb6833ee301f36e7f08d23eec6ebf1",
  "kit": "1",
  "pages": {
   "index.html": {
-   "date": "2026-12-21",
-   "hash": "cd0dfb7e01a6470cf06f2fc1da2afd882e4dc95fad032236aff0669708b011fa"
+   "date": "2026-12-24",
+   "hash": "dc660f2599f5b67822de498cd1ff4fdbf41ebc92a7f95cea60e05fdba67a5a05"
   }
  },
  "schema": 1
