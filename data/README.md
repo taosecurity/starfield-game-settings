@@ -68,4 +68,4 @@ The files hold only our own extraction. They do not include any data from other 
 
 ## License
 
-The data is released under the MIT License. The full text is in the LICENSE file at https://github.com/taosecurity/starfield-game-settings/blob/main/LICENSE.
+The page code is under the MIT License; the full text is in the LICENSE file at https://github.com/taosecurity/starfield-game-settings/blob/main/LICENSE. Starfield and its names, text and data belong to their owners.

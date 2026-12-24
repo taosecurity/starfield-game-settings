@@ -40,6 +40,8 @@
   }
   function filter() {
     var terms = q.value.toLowerCase().split(/\s+/).filter(Boolean), k = fk.value, t = ft.value, c = fc.value, ch = fch.checked;
+    listLink = listLinks.filter(function (x) { return x.dataset.kind === k && (x.dataset.changed === '1') === ch; })[0] || allLink;
+    syncList();
     hits = [];
     for (var n = 0; n < ROWS.length; n++) {
       var r = ROWS[n];
@@ -81,7 +83,7 @@
     .forEach(function (c) { var o = document.createElement('option'); o.value = c; o.textContent = (c === '(none)' ? 'No category (MAIN)' : c) + ' (' + cats[c] + ')'; fc.appendChild(o); });
   [q, fk, ft, fc, fch].forEach(function (el) { el.addEventListener(el === q ? 'input' : 'change', function () { filter(); }); });
   // Five menu links share href="#list". The menu highlight script (spy.js) lights only the "All settings" link (class sec);
-  // this code shows the link the reader chose last as lit instead, and holds the All settings link back (class hold).
+  // this code shows the link that matches the Kind and Changed filters as lit instead, and holds the All settings link back (class hold).
   var listLinks = [].slice.call(document.querySelectorAll('.toc a[href="#list"]'));
   var allLink = document.querySelector('.toc a[href="#list"][data-kind=""]'), listLink = allLink;
   function syncList() {
@@ -98,8 +100,6 @@
   if ('MutationObserver' in window) new MutationObserver(syncList).observe(allLink, { attributes: true, attributeFilter: ['class'] });
   document.querySelectorAll('[data-kind]').forEach(function (a) {
     a.addEventListener('click', function () {
-      var m = a.closest('.toc') ? a : document.querySelector('.toc a[href="#list"][data-kind="' + a.dataset.kind + '"]' + (a.dataset.changed === '1' ? '[data-changed="1"]' : ':not([data-changed])'));
-      if (m) { listLink = m; syncList(); }
       fk.value = a.dataset.kind; fch.checked = a.dataset.changed === '1'; ft.value = ''; fc.value = ''; filter(); });
   });
   document.querySelectorAll('[data-q]').forEach(function (a) {
