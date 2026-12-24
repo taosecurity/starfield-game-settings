@@ -58,4 +58,4 @@ Richard Bejtlich of [Richard Presents Starfield Essentials](https://www.youtube.
 
 This is an unofficial list, not made or endorsed by Bethesda. Starfield is a trademark of ZeniMax Media.
 
-The page is `index.html`, with its styles and scripts in `assets/` and no external dependencies. Its code (layout and search) is under the MIT license; see [LICENSE](LICENSE).
+The page is `index.html`, with its styles and scripts in `assets/` and no external dependencies. Its code (layout and search) is under the MIT license; see [LICENSE](LICENSE). Starfield and its names, text and data belong to their owners.
