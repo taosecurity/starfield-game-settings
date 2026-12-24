@@ -134,10 +134,3 @@
   } catch (e) {}
   filter();
 })();
-// On a narrow screen the menu is a block above the page and the sticky search bar wraps taller, so a jumped-to section sits lower
-// (scroll margin 220px). The kit's menu highlight (spy.js, which starts after this script) counts a section as in view once its top
-// is within data-spy-line px of the window's top (default 100); give it 260 there so the section a menu link jumps to lights up.
-(function () {
-  var toc = document.querySelector('.toc');
-  if (toc && window.matchMedia('(max-width: 860px)').matches) toc.setAttribute('data-spy-line', '260');
-})();
