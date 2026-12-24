@@ -19,8 +19,8 @@ On PC, press the **~** key (the key under Esc) to open the console, type or past
 
 ## What's on the page
 
-- The page lists 6,834 game settings: 6,626 built into `Starfield.exe`, 191 that exist only as records in `Starfield.esm`, and 17 that exist only in the DLC files. Where `Starfield.esm` has a record, its value and Form ID are shown too, and the 1,224 records that change the built-in default are marked.
-- It also lists 4,923 INI settings, each with its section (`fFPWorldFOV:Camera`), and 3,774 settings only the Creation Kit defines.
+- The page lists 6,834 game settings: 6,626 built into `Starfield.exe`, 191 that exist only as records in `Starfield.esm`, and 17 that exist only in the DLC files. Where `Starfield.esm` has a record, its value and Form ID are shown too, and the 1,231 records that change the built-in default are marked.
+- It also lists 4,923 INI settings, each with its section (`fFPWorldFOV:Camera`), and 3,781 settings only the Creation Kit defines.
 - You can search, filter by kind, value type, category and "Changed by Starfield.esm", and click a console command (`getgs` / `getini`) to copy it.
 - Short explanations cover the kinds of settings, how to read the names, settings worth trying, how mods change game settings, and a few fossils from earlier Bethesda games.
 
