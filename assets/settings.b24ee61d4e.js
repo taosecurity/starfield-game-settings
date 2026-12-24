@@ -40,7 +40,7 @@
   }
   function filter() {
     var terms = q.value.toLowerCase().split(/\s+/).filter(Boolean), k = fk.value, t = ft.value, c = fc.value, ch = fch.checked;
-    listLink = listLinks.filter(function (x) { return x.dataset.kind === k && (x.dataset.changed === '1') === ch; })[0] || allLink;
+    listLink = listLinks.filter(function (x) { return (x.dataset.kind === k || (ch && !k)) && (x.dataset.changed === '1') === ch; })[0] || allLink;
     syncList();
     hits = [];
     for (var n = 0; n < ROWS.length; n++) {
@@ -96,6 +96,7 @@
     });
     allLink.classList.toggle('hold', on && listLink !== allLink);
     if (on && listLink !== allLink) allLink.removeAttribute('aria-current');
+    else if (on) allLink.setAttribute('aria-current', 'location');
   }
   if ('MutationObserver' in window) new MutationObserver(syncList).observe(allLink, { attributes: true, attributeFilter: ['class'] });
   document.querySelectorAll('[data-kind]').forEach(function (a) {
