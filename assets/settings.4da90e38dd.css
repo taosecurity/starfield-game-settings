@@ -2,8 +2,6 @@
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent-soft: #232b45; --mark: #5a4b12; --warn: #f0c56a; --warn-soft: #3a2f12; --ok: #7fd4a4; --ok-soft: #173326; --tint-dot-l: 62%; } }
 :root[data-theme="dark"] { --accent-soft: #232b45; --mark: #5a4b12; --warn: #f0c56a; --warn-soft: #3a2f12; --ok: #7fd4a4; --ok-soft: #173326; --tint-dot-l: 62%; }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
-header, section, h3[id] { scroll-margin-top: 162px; }
-@media (max-width: 860px) { header, section, h3[id] { scroll-margin-top: 286px; } }
 main > .lead { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; min-width: 0; }
 .bar { --h: 202; }
 h2 { font-size: 21px; font-weight: 650; line-height: 1.3; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }

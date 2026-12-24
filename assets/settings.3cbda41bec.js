@@ -80,7 +80,7 @@
   })
     .forEach(function (c) { var o = document.createElement('option'); o.value = c; o.textContent = (c === '(none)' ? 'No category (MAIN)' : c) + ' (' + cats[c] + ')'; fc.appendChild(o); });
   [q, fk, ft, fc, fch].forEach(function (el) { el.addEventListener(el === q ? 'input' : 'change', function () { filter(); }); });
-  // Five menu links share href="#list". The house menu script (SPY, below) lights only the "All settings" link (class sec);
+  // Five menu links share href="#list". The menu highlight script (spy.js) lights only the "All settings" link (class sec);
   // this code shows the link the reader chose last as lit instead, and holds the All settings link back (class hold).
   var listLinks = [].slice.call(document.querySelectorAll('.toc a[href="#list"]'));
   var allLink = document.querySelector('.toc a[href="#list"][data-kind=""]'), listLink = allLink;
